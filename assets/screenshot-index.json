@@ -1,0 +1,117 @@
+[
+  {
+    "page": 2,
+    "file": "screenshots/01-console-methods.png",
+    "title": "Console message logging"
+  },
+  {
+    "page": 3,
+    "file": "screenshots/02-log-info.png",
+    "title": "Log info - console.log() and console.info()"
+  },
+  {
+    "page": 4,
+    "file": "screenshots/03-log-warning.png",
+    "title": "Log warning - console.warn()"
+  },
+  {
+    "page": 5,
+    "file": "screenshots/04-log-error.png",
+    "title": "Log error - console.error()"
+  },
+  {
+    "page": 6,
+    "file": "screenshots/05-log-table-group.png",
+    "title": "Log table and group - console.table(), group(), groupEnd()"
+  },
+  {
+    "page": 7,
+    "file": "screenshots/06-log-custom.png",
+    "title": "Custom CSS-styled output - %c"
+  },
+  {
+    "page": 8,
+    "file": "screenshots/07-browser-404.png",
+    "title": "Browser diagnostic - real HTTP 404"
+  },
+  {
+    "page": 9,
+    "file": "screenshots/08-browser-typeerror.png",
+    "title": "Browser diagnostic - uncaught TypeError"
+  },
+  {
+    "page": 10,
+    "file": "screenshots/09-browser-violation.png",
+    "title": "Browser diagnostic - performance violation"
+  },
+  {
+    "page": 11,
+    "file": "screenshots/10-filter-info.png",
+    "title": "Filter by log level - Info"
+  },
+  {
+    "page": 12,
+    "file": "screenshots/11-filter-warnings.png",
+    "title": "Filter by log level - Warnings"
+  },
+  {
+    "page": 13,
+    "file": "screenshots/12-filter-errors.png",
+    "title": "Filter by log level - Errors"
+  },
+  {
+    "page": 14,
+    "file": "screenshots/13-filter-text.png",
+    "title": "Filter by text - keyword search"
+  },
+  {
+    "page": 15,
+    "file": "screenshots/14-filter-regex.png",
+    "title": "Filter by regular expression"
+  },
+  {
+    "page": 16,
+    "file": "screenshots/15-filter-source.png",
+    "title": "Filter by message source - devtools.js"
+  },
+  {
+    "page": 17,
+    "file": "screenshots/16-filter-network-source.png",
+    "title": "Filter by message source - network resource"
+  },
+  {
+    "page": 18,
+    "file": "screenshots/17-filter-user-messages.png",
+    "title": "Filter by user messages"
+  },
+  {
+    "page": 19,
+    "file": "screenshots/18-reproduce-bug.png",
+    "title": "Debugging cycle 1 - reproduce the bug"
+  },
+  {
+    "page": 20,
+    "file": "screenshots/19-line-breakpoint.png",
+    "title": "Debugging cycle 2 - Sources and a line breakpoint"
+  },
+  {
+    "page": 21,
+    "file": "screenshots/20-paused-scope-watch.png",
+    "title": "Debugging cycle 3 - pause, Scope, and Watch"
+  },
+  {
+    "page": 22,
+    "file": "screenshots/21-paused-console-drawer.png",
+    "title": "Debugging cycle 4 - evaluate in the Console drawer"
+  },
+  {
+    "page": 23,
+    "file": "screenshots/22-apply-fix.png",
+    "title": "Debugging cycle 5 - apply and save the fix"
+  },
+  {
+    "page": 24,
+    "file": "screenshots/23-verify-fix.png",
+    "title": "Debugging cycle 6 - verify the corrected behavior"
+  }
+]
